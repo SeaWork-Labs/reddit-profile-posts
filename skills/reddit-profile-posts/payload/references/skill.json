@@ -1,0 +1,6 @@
+{
+  "key": "reddit.profile.posts",
+  "slug": "reddit-profile-posts",
+  "name": "Reddit 用户帖子采集",
+  "version": "1.0.1"
+}

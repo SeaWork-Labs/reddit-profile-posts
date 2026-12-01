@@ -1,0 +1,94 @@
+{
+  "method": "GET",
+  "parameters": [
+    {
+      "name": "language",
+      "in": "query",
+      "required": false,
+      "type": "string",
+      "descriptionZh": "返回内容使用的语言，采用 IETF 语言标签；默认 en-US / Preferred response language as an IETF language tag; default: en-US",
+      "descriptionEn": "返回内容使用的语言，采用 IETF 语言标签；默认 en-US / Preferred response language as an IETF language tag; default: en-US",
+      "example": "",
+      "schema": {
+        "type": "string",
+        "minLength": 2,
+        "maxLength": 16,
+        "pattern": "^[A-Za-z]{2,3}(?:-[A-Za-z0-9]{2,8})*$",
+        "description": "返回内容使用的语言，采用 IETF 语言标签；默认 en-US / Preferred response language as an IETF language tag; default: en-US",
+        "default": "en-US",
+        "title": "Language"
+      }
+    },
+    {
+      "name": "username",
+      "in": "query",
+      "required": true,
+      "type": "string",
+      "descriptionZh": "用户名",
+      "descriptionEn": "Username",
+      "example": "spez",
+      "schema": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 20,
+        "pattern": "^[A-Za-z0-9_-]+$",
+        "description": "用户名/Username",
+        "title": "Username"
+      }
+    },
+    {
+      "name": "sort",
+      "in": "query",
+      "required": false,
+      "type": "string",
+      "descriptionZh": "排序方式",
+      "descriptionEn": "Sort method: NEW, TOP, HOT, CONTROVERSIAL",
+      "example": "NEW",
+      "schema": {
+        "enum": [
+          "NEW",
+          "TOP",
+          "HOT",
+          "CONTROVERSIAL"
+        ],
+        "type": "string",
+        "description": "排序方式/Sort method: NEW, TOP, HOT, CONTROVERSIAL",
+        "default": "NEW",
+        "title": "Sort"
+      }
+    },
+    {
+      "name": "after",
+      "in": "query",
+      "required": false,
+      "type": "string",
+      "descriptionZh": "分页参数",
+      "descriptionEn": "Pagination parameter",
+      "example": "",
+      "schema": {
+        "type": "string",
+        "maxLength": 4096,
+        "description": "分页参数/Pagination parameter",
+        "default": "",
+        "title": "After"
+      }
+    },
+    {
+      "name": "need_format",
+      "in": "query",
+      "required": false,
+      "type": "boolean",
+      "descriptionZh": "是否需要清洗数据",
+      "descriptionEn": "Whether to clean and format the data",
+      "example": "false",
+      "schema": {
+        "type": "boolean",
+        "description": "是否需要清洗数据/Whether to clean and format the data",
+        "default": false,
+        "title": "Need Format"
+      }
+    }
+  ],
+  "requestBodyRequired": false,
+  "requestBodySchema": null
+}
